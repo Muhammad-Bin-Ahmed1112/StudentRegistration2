@@ -1,0 +1,9 @@
+<resources>
+<color name="primary">#243B8F</color>
+<color name="onPrimary">#FFFFFF</color>
+<color name="surface">#F7F8FC</color>
+<color name="onSurface">#161A2B</color>
+<color name="variant">#4A5068</color>
+<color name="card">#FFFFFF</color>
+<color name="circle">#E2E7FA</color>
+<color name="accent">#F2A900</color></resources>

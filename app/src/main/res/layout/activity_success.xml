@@ -1,0 +1,17 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:padding="24dp">
+<ImageView android:layout_width="96dp" android:layout_height="96dp" android:src="@drawable/ic_check" android:contentDescription="Success"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:layout_marginTop="16dp" android:text="Registration Successful" android:textAppearance="?textAppearanceHeadlineMedium" android:textStyle="bold"/>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:layout_marginBottom="32dp" app:cardCornerRadius="20dp" app:cardElevation="3dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+<View android:layout_width="match_parent" android:layout_height="12dp" android:background="@color/accent"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingBottom="20dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Name" android:textColor="?colorOnSurfaceVariant" android:textAppearance="?textAppearanceLabelLarge"/>
+<TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="?textAppearanceTitleMedium" android:textIsSelectable="true"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Email" android:textColor="?colorOnSurfaceVariant" android:textAppearance="?textAppearanceLabelLarge"/>
+<TextView android:id="@+id/email" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="?textAppearanceTitleMedium" android:textIsSelectable="true"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Roll No." android:textColor="?colorOnSurfaceVariant" android:textAppearance="?textAppearanceLabelLarge"/>
+<TextView android:id="@+id/roll" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="?textAppearanceTitleMedium" android:textIsSelectable="true"/>
+</LinearLayout></LinearLayout></com.google.android.material.card.MaterialCardView>
+<com.google.android.material.button.MaterialButton android:id="@+id/home" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp" android:text="Back to Welcome"/>
+</LinearLayout></ScrollView>

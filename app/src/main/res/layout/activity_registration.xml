@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:title="Registration" app:navigationIcon="@drawable/ic_back" app:navigationContentDescription="Back"/>
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your details" android:textAppearance="?textAppearanceHeadlineSmall" android:textStyle="bold"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="24dp" android:text="All three fields are required." android:textColor="?colorOnSurfaceVariant"/>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/nameLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="Full Name" app:helperText="As on your school records" app:errorEnabled="false" app:startIconDrawable="@drawable/ic_person">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName|textCapWords" android:imeOptions="actionNext" android:maxLines="1"/>
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/emailLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="Email Address" app:helperText="For example, name@example.com" app:errorEnabled="false" app:startIconDrawable="@drawable/ic_email">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/email" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" android:imeOptions="actionNext" android:maxLines="1"/>
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.textfield.TextInputLayout android:id="@+id/rollLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="Roll No." app:helperText="Printed on your admission slip" app:errorEnabled="false" app:startIconDrawable="@drawable/ic_badge">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/roll" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text|textCapCharacters" android:imeOptions="actionDone" android:maxLines="1"/>
+</com.google.android.material.textfield.TextInputLayout>
+<com.google.android.material.button.MaterialButton android:id="@+id/submit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="Submit"/>
+</LinearLayout></ScrollView></LinearLayout>

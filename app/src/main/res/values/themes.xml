@@ -1,0 +1,19 @@
+<resources><style name="Theme.App" parent="Theme.Material3.DayNight.NoActionBar">
+<item name="colorPrimary">@color/primary</item>
+<item name="colorOnPrimary">@color/onPrimary</item>
+<item name="colorSurface">@color/surface</item>
+<item name="android:colorBackground">@color/surface</item>
+<item name="colorOnSurface">@color/onSurface</item>
+<item name="colorOnSurfaceVariant">@color/variant</item>
+<item name="colorSurfaceContainerLow">@color/card</item>
+<item name="android:statusBarColor">@color/surface</item>
+<item name="android:navigationBarColor">@color/surface</item>
+<item name="android:windowLightStatusBar">@bool/light</item>
+<item name="android:windowLightNavigationBar">@bool/light</item>
+<item name="android:windowAnimationStyle">@style/Motion</item>
+</style><style name="Motion" parent="@android:style/Animation.Activity">
+<item name="android:activityOpenEnterAnimation">@anim/in_right</item>
+<item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+<item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+<item name="android:activityCloseExitAnimation">@anim/out_right</item>
+</style></resources>
